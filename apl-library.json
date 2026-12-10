@@ -3,7 +3,7 @@
  "package": "logfmter",
  "version": "1.0.0",
  "title": "مكتبة logfmter للغة APL",
- "description": "مكتبة logfmter للغة APL. كلمات عربية للغة APL تلف حزمة logfmter.",
+ "description": "تسجيل بصيغة logfmt بأسماء عربية: تسطيح القواميس والحقول الإضافية.",
  "entry": "logfmter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
